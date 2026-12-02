@@ -1,5 +1,7 @@
 # Predicting Spotify songs popularity
 
+> 📦 **Archived.** University project (MSc in Data Science, University of Trento, 2022). Kept for reference; not maintained.
+
 A big data system able to predict popularity in 6 and 12 months of recently trending songs.
 
 The architecture of the system includes a MySQL database in which information about songs stored, a set of models to
